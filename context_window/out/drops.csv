@@ -1,0 +1,12 @@
+transcript_id,utterance_id,category
+23,0,greeting
+23,1,greeting
+41,0,greeting
+41,1,other_procedural
+41,4,small_talk
+41,5,small_talk
+41,6,small_talk
+56,174,goodbye
+76,0,greeting
+76,1,greeting
+76,67,goodbye

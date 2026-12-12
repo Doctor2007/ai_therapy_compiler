@@ -1,0 +1,111 @@
+transcript_id,topic,turns,client_turns,client_words,total_words,est_tokens
+0,reducing alcohol consumption,54,27,263,808,1197
+1,reducing alcohol consumption,37,18,222,798,1145
+2,weight loss; diet,36,18,342,923,1283
+3,problem recognition,16,8,217,339,491
+4,better oral health,59,29,237,509,840
+5,reducing recidivism,203,101,898,2185,3429
+6,asthma management,53,26,369,767,1158
+7,reducing alcohol consumption,66,33,381,789,1183
+8,smoking cessation ,30,15,456,882,1219
+11,reducing recidivism,15,7,51,232,345
+12,smoking cessation ,52,25,308,1141,1664
+13,taking medicine / following medical procedure,14,7,102,372,556
+14,weight loss,49,24,213,510,788
+16,reducing alcohol consumption,24,12,292,524,755
+18,reducing gambling,115,57,540,2060,2992
+19,reducing recidivism,17,8,127,162,251
+20,smoking cessation ,47,23,516,1000,1405
+21,reducing alcohol consumption,248,125,1070,2802,4432
+22,supporting client to live in more alignment with her values,133,66,967,1529,2390
+23,anxiety management,79,39,1627,2357,3188
+24,smoking cessation ,22,11,322,618,860
+25,weight loss,34,17,322,611,876
+26,compliance with rules,13,6,84,300,424
+28,smoking cessation ,123,61,783,1468,2297
+29,weight loss,38,18,330,1111,1617
+30,charging battery,29,14,99,397,601
+31,taking medicine / following medical procedure,55,27,345,958,1434
+33,smoking cessation ,78,39,331,690,1134
+34,reducing alcohol consumption,117,58,1181,2725,3881
+35,more exercise / increasing activity; weight loss,35,17,814,1238,1730
+36,changing approach to disease,315,157,1379,2983,4816
+37,reducing violence,41,20,295,575,848
+38,reducing alcohol consumption,95,47,997,2226,3218
+39,smoking cessation ,73,36,847,1587,2332
+40,reducing drug use,20,10,151,231,359
+41,unidentifiable,85,43,1330,1607,2293
+42,weight loss,15,8,209,306,432
+43,increasing self-confidence,50,25,679,1232,1707
+45,compliance with rules,52,26,175,750,1098
+46,reducing alcohol consumption,60,30,287,958,1446
+47,opening up,15,7,13,216,323
+48,diabetes management,28,14,179,273,442
+49,reducing gambling,182,91,651,2185,3461
+50,reducing coffee consumption,51,26,389,661,1018
+51,taking medicine / following medical procedure,16,8,67,232,352
+52,reducing alcohol consumption,29,14,191,511,770
+54,more exercise / increasing activity,41,20,191,541,824
+55,reducing drug use,65,32,563,1202,1729
+56,more exercise / increasing activity,175,87,1008,2387,3615
+58,more exercise / increasing activity,101,50,968,1565,2371
+60,smoking cessation ,95,48,492,1158,1822
+61,increasing activity; taking medicine / following medical procedure,126,63,521,1179,1911
+62,completion of community service,46,22,227,741,1061
+63,reducing drug use,60,30,409,983,1473
+64,reducing drug use,262,132,2776,4260,6279
+65,smoking cessation,35,18,158,294,494
+66,diabetes management,31,15,371,945,1329
+67,smoking cessation,47,23,181,674,1009
+68,reducing alcohol consumption,204,100,1713,3411,5032
+70,providing information on medicines,12,6,37,199,315
+71,reducing recidivism,169,84,736,1700,2716
+73,reducing drug use,26,13,95,276,422
+76,unidentifiable,68,35,1054,1580,2341
+77,more exercise / increasing activity,43,21,202,838,1182
+78,asthma management,75,37,369,1535,2262
+79,recognising success,11,6,201,335,451
+80,smoking cessation,64,32,405,662,1023
+81,taking medicine / following medical procedure,21,9,90,223,349
+82,reducing alcohol consumption,37,18,145,552,807
+83,taking medicine / following medical procedure,128,64,589,1708,2548
+84,reducing recidivism,235,117,824,2563,4030
+85,taking medicine / following medical procedure,131,65,949,1749,2672
+86,reducing drug use,41,21,167,320,553
+87,reducing alcohol consumption,26,13,267,419,639
+88,compliance with rules,69,35,347,1068,1495
+89,reducing drug use,45,22,485,763,1059
+91,smoking cessation,79,39,775,1525,2207
+93,more exercise / increasing activity,25,12,236,525,770
+94,Being assertive with flatmate about moving out,62,31,822,1285,1802
+95,reducing self-harm,36,18,256,936,1306
+96,reducing alcohol consumption,92,46,735,1965,2866
+97,weight loss,108,54,553,1040,1650
+98,avoiding DOI,394,197,2919,5124,7851
+99,reducing alcohol consumption,33,16,263,916,1278
+100,reducing recidivism,283,142,3145,4781,7062
+101,reducing alcohol consumption,64,32,307,929,1366
+103,engaging in community activities,17,8,120,209,319
+104,reducing alcohol consumption; safe sex,55,27,321,906,1352
+105,weight loss,50,25,621,811,1181
+107,reducing self-harm,18,9,143,366,508
+108,taking steps towards getting help with day-care,57,28,641,1584,2228
+109,smoking cessation,46,23,680,1264,1789
+110,unidentifiable,101,52,1014,1442,2185
+111,reducing drug use; following medical procedure,59,29,354,1022,1481
+112,reducing alcohol consumption,65,32,993,1527,2165
+113,smoking cessation,50,25,403,1222,1739
+114,reducing alcohol consumption,24,12,660,1013,1364
+116,overcoming issues at school,167,83,1461,2519,3763
+117,reducing alcohol consumption,93,45,677,1313,1956
+119,managing life,86,43,786,1330,1961
+120,more exercise / increasing activity; weight loss,31,15,270,794,1107
+121,diabetes management,598,299,3828,7347,11271
+122,unidentifiable,26,13,115,207,352
+124,more exercise / increasing activity,55,28,977,1622,2258
+125,unidentifiable,7,4,53,102,148
+127,asthma management,60,30,475,901,1357
+128,smoking cessation; reducing alcohol consumption,34,17,409,1004,1433
+129,birth control,36,18,200,435,673
+132,diet; reducing alcohol consumption; diabetes management,40,20,378,970,1344
+133,reducing recidivism,381,190,1921,4540,7045
