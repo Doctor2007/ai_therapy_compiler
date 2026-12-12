@@ -6,14 +6,20 @@ root/
 ├── raw/AnnoMI-simple.csv      # the dataset (agents never see it)
 ├── held_out/                  # hidden labels, video info, candidate list (made by script 01)
 ├── reports/                   # FINAL PRODUCT: client_<id>.html, one per client (made by script 04)
+├── individual_transcripts/    # full conversations, one plain-text file per selected client
 ├── requirements.txt           # pandas, networkx, matplotlib
 ├── README.md
 └── context_window/            # open THIS folder in opencode; run every script from here
     ├── AGENTS.md
     ├── scripts/               # 01 to 04
-    ├── data/                  # working/ and filtered/ appear
+    ├── data/                  # working/ (trimmed transcripts) and filtered/ appear
     └── out/                   # drops.csv, facts.csv, themes.csv, edges.csv, log.md
 ```
+
+`individual_transcripts/client_<id>.txt` contains the full conversation for each client, including
+therapist and client turns. These files are reference copies of the full transcripts. The
+pipeline uses the trimmed working copies in `context_window/data/working/`; its final reports
+are written to `reports/`.
 
 ## Steps
 | # | Who | What |
